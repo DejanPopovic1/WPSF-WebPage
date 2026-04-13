@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WPSF - Wellway Protea Security Forum</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <img src="WPSFIcon.png" alt="WPSF Logo" class="logo">
+      <div class="header-text">
+        <h1>Wellway Protea Security Forum</h1>
+        <p class="tagline">Making Our Community Safer!</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== TAB NAVIGATION ===== -->
+  <nav class="tab-nav">
+    <button class="tab-btn active" onclick="showTab('welcome', this)">Welcome</button>
+    <button class="tab-btn" onclick="showTab('about', this)">About Us</button>
+    <button class="tab-btn" onclick="showTab('contact', this)">Contact Us</button>
+  </nav>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main>
+
+    <!-- ==================== WELCOME TAB ==================== -->
+    <section id="welcome" class="tab-section active">
+
+      <!-- Hero -->
+      <div class="hero">
+        <div class="hero-overlay"></div>
+        <img
+          src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1400&q=80"
+          alt="Peaceful suburban neighbourhood"
+          class="hero-img"
+        >
+        <div class="hero-content">
+          <h2>Welcome to WPSF</h2>
+          <p>Neighbours looking out for neighbours in Wellway Park &amp; Proteaville, Durbanville.</p>
+          <a href="#" class="btn-primary" onclick="showTab('contact', document.querySelector('[data-tab=contact]')); return false;">Get Involved</a>
+        </div>
+      </div>
+
+      <!-- Intro strip -->
+      <div class="intro-strip">
+        <p>
+          The Wellway Protea Security Forum is a voluntary neighbourhood watch serving the communities of
+          <strong>Wellway Park</strong> and <strong>Proteaville</strong>. Our residents come together to
+          patrol, observe, and report — keeping our streets safer for everyone.
+        </p>
+      </div>
+
+      <!-- Feature cards -->
+      <div class="section-container">
+        <h3 class="section-title">Why WPSF Matters</h3>
+        <div class="card-grid">
+
+          <div class="card">
+            <div class="card-icon">&#128065;</div>
+            <h4>Observe &amp; Report</h4>
+            <p>
+              Our volunteers act as the community's extra eyes and ears. We don't confront — we
+              monitor suspicious activity and communicate directly with SAPS and armed response.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">&#128101;</div>
+            <h4>Community Spirit</h4>
+            <p>
+              WPSF is more than crime prevention. We build relationships between neighbours through
+              events, meetings, and a shared commitment to our suburb's well-being.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">&#128274;</div>
+            <h4>Proven Safety</h4>
+            <p>
+              Active neighbourhood watches are one of the most effective crime deterrents available.
+              Regular patrols and awareness campaigns make would-be criminals think twice.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">&#128222;</div>
+            <h4>Fast Communication</h4>
+            <p>
+              A reliable communication network connects members, SAPS, and security companies
+              so that any threat is responded to quickly and efficiently.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Photo row -->
+      <div class="photo-row">
+        <div class="photo-item">
+          <img
+            src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=600&q=80"
+            alt="Community members together"
+          >
+          <p>Building community bonds</p>
+        </div>
+        <div class="photo-item">
+          <img
+            src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&w=600&q=80"
+            alt="Neighbourhood patrol volunteers"
+          >
+          <p>Volunteers on patrol</p>
+        </div>
+        <div class="photo-item">
+          <img
+            src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=600&q=80"
+            alt="Community meeting"
+          >
+          <p>Regular community meetings</p>
+        </div>
+      </div>
+
+      <!-- CTA banner -->
+      <div class="cta-banner">
+        <h3>Ready to make a difference?</h3>
+        <p>Membership is free, voluntary, and open to all residents and property owners in Wellway Park and Proteaville.</p>
+        <button class="btn-primary" onclick="showTab('contact', document.querySelectorAll('.tab-btn')[2])">Join Us Today</button>
+      </div>
+
+    </section>
+
+    <!-- ==================== ABOUT US TAB ==================== -->
+    <section id="about" class="tab-section">
+
+      <div class="page-hero page-hero--about">
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content">
+          <h2>About the WPSF</h2>
+          <p>Established to protect and unite the communities of Wellway Park and Proteaville</p>
+        </div>
+      </div>
+
+      <div class="section-container">
+
+        <!-- Mission -->
+        <div class="about-block">
+          <div class="about-text">
+            <h3>Our Mission</h3>
+            <p>
+              The Wellway Protea Security Forum (WPSF) is a voluntary association of residents from
+              Wellway Park and Proteaville — suburbs of Durbanville — who proactively respond to crime
+              threats in their community. We are affiliated with the <strong>Durbanville Community
+              Police Forum</strong> and operate in full cooperation with SAPS and local security services.
+            </p>
+            <p>
+              Our founding motto captures everything we stand for:
+            </p>
+            <blockquote>"Making Our Community Safer!"</blockquote>
+          </div>
+          <div class="about-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=80"
+              alt="Planning and coordination"
+            >
+          </div>
+        </div>
+
+        <!-- Objectives -->
+        <h3 class="section-title">Our Five Objectives</h3>
+        <div class="objectives-list">
+
+          <div class="objective-item">
+            <span class="obj-num">01</span>
+            <div>
+              <h4>Proactive Crime Prevention</h4>
+              <p>Define boundaries, establish patrol zones with SAPS guidance, and set up the necessary communication infrastructure to prevent crime before it happens.</p>
+            </div>
+          </div>
+
+          <div class="objective-item">
+            <span class="obj-num">02</span>
+            <div>
+              <h4>Recognition &amp; Cooperation</h4>
+              <p>Work closely with SAPS and local armed response companies. We inform them of our activities and build lasting partnerships that make the whole system stronger.</p>
+            </div>
+          </div>
+
+          <div class="objective-item">
+            <span class="obj-num">03</span>
+            <div>
+              <h4>Community &amp; Unity</h4>
+              <p>Organise social events, braais, and fundraisers that bring neighbours together and foster the kind of community trust that is itself a crime deterrent.</p>
+            </div>
+          </div>
+
+          <div class="objective-item">
+            <span class="obj-num">04</span>
+            <div>
+              <h4>Public Awareness</h4>
+              <p>Distribute safety tips, crime prevention news, and updates so that every resident is informed and vigilant — because an aware community is a safe community.</p>
+            </div>
+          </div>
+
+          <div class="objective-item">
+            <span class="obj-num">05</span>
+            <div>
+              <h4>Cooperation with Law Enforcement</h4>
+              <p>Facilitate direct dialogue between residents and SAPS, ensuring that community concerns are heard and that policing is responsive to local needs.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- How Patrols Work -->
+        <div class="info-box">
+          <h3>How Our Patrols Work</h3>
+          <div class="info-grid">
+            <div class="info-item">
+              <span class="info-icon">&#128663;</span>
+              <h4>Personal Vehicles</h4>
+              <p>Volunteers use their own vehicles to patrol predefined zones within Wellway Park and Proteaville.</p>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">&#128172;</span>
+              <h4>Observe &amp; Report Only</h4>
+              <p>Our mandate is strictly to observe and report. Volunteers never confront suspects — that is the job of SAPS and armed response.</p>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">&#129670;</span>
+              <h4>Safety First</h4>
+              <p>Volunteers follow documented safety guidelines, obey all traffic laws, and sign an indemnity form before their first patrol.</p>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">&#128203;</span>
+              <h4>Infrastructure Observation</h4>
+              <p>We also report non-crime issues — broken street lights, unattended plots, graffiti — that can lead to crime if left unaddressed.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Membership -->
+        <div class="about-block about-block--reverse">
+          <div class="about-text">
+            <h3>Membership</h3>
+            <p>Membership is <strong>completely free and voluntary</strong>. To join you must:</p>
+            <ul class="styled-list">
+              <li>Be 18 years or older</li>
+              <li>Be a resident, or own property or a business, in Wellway Park or Proteaville</li>
+              <li>Provide proof of residence or ownership</li>
+              <li>Accept the WPSF Constitution and Code of Conduct</li>
+            </ul>
+            <p>
+              There are two membership types: <strong>Patrolling Members</strong> who actively join patrols,
+              and <strong>Non-Patrolling Members</strong> who support the forum in other ways. Every
+              contribution matters.
+            </p>
+          </div>
+          <div class="about-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=600&q=80"
+              alt="Community members"
+            >
+          </div>
+        </div>
+
+        <!-- Committee -->
+        <h3 class="section-title">Our Committee Structure</h3>
+        <div class="committee-grid">
+          <div class="committee-card">
+            <span class="committee-icon">&#127950;</span>
+            <h4>Chairman</h4>
+            <p>Overall leadership and final decision-making authority</p>
+          </div>
+          <div class="committee-card">
+            <span class="committee-icon">&#127951;</span>
+            <h4>Vice-Chairman</h4>
+            <p>Supports the Chairman and acts in their absence</p>
+          </div>
+          <div class="committee-card">
+            <span class="committee-icon">&#128176;</span>
+            <h4>Treasurer</h4>
+            <p>Manages all financial records, funds, and reporting</p>
+          </div>
+          <div class="committee-card">
+            <span class="committee-icon">&#128242;</span>
+            <h4>Communications Officer</h4>
+            <p>Handles all internal and external communications</p>
+          </div>
+          <div class="committee-card">
+            <span class="committee-icon">&#128196;</span>
+            <h4>Secretary</h4>
+            <p>Manages administration, records, and meeting minutes</p>
+          </div>
+          <div class="committee-card">
+            <span class="committee-icon">&#128736;</span>
+            <h4>Operations Manager</h4>
+            <p>Coordinates patrol zones, schedules, and volunteers</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT US TAB ==================== -->
+    <section id="contact" class="tab-section">
+
+      <div class="page-hero page-hero--contact">
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content">
+          <h2>Contact Us</h2>
+          <p>Get in touch — we'd love to hear from you</p>
+        </div>
+      </div>
+
+      <div class="section-container">
+
+        <div class="contact-layout">
+
+          <!-- Contact details -->
+          <div class="contact-info">
+            <h3>Reach Out to WPSF</h3>
+            <p>
+              Whether you want to join, report a concern, or simply find out more about what we do,
+              don't hesitate to get in touch. A committee member will get back to you as soon as possible.
+            </p>
+
+            <div class="contact-cards">
+
+              <div class="contact-card">
+                <span class="contact-icon">&#128222;</span>
+                <div>
+                  <h4>Phone / WhatsApp</h4>
+                  <a href="tel:0613550832">061 355 0832</a>
+                </div>
+              </div>
+
+              <div class="contact-card">
+                <span class="contact-icon">&#128140;</span>
+                <div>
+                  <h4>Email</h4>
+                  <a href="mailto:dejan.dp.popovic@gmail.com">dejan.dp.popovic@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-card">
+                <span class="contact-icon">&#128205;</span>
+                <div>
+                  <h4>Area of Operation</h4>
+                  <p>Wellway Park &amp; Proteaville, Durbanville, Western Cape</p>
+                </div>
+              </div>
+
+              <div class="contact-card">
+                <span class="contact-icon">&#128101;</span>
+                <div>
+                  <h4>Affiliated With</h4>
+                  <p>Durbanville Community Police Forum</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Join / message form -->
+          <div class="contact-form-wrap">
+            <h3>Send Us a Message</h3>
+            <form class="contact-form" onsubmit="handleForm(event)">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Your full name" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="e.g. 082 000 0000">
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="your@email.com" required>
+              </div>
+              <div class="form-group">
+                <label for="interest">I am interested in...</label>
+                <select id="interest">
+                  <option value="">-- Please select --</option>
+                  <option value="patrol">Becoming a patrolling member</option>
+                  <option value="nonpatrol">Becoming a non-patrolling member</option>
+                  <option value="info">General information</option>
+                  <option value="report">Reporting a concern</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" rows="4" placeholder="Tell us a bit about yourself or your enquiry..."></textarea>
+              </div>
+              <button type="submit" class="btn-primary btn-full">Send Message</button>
+            </form>
+            <div id="form-success" class="form-success hidden">
+              <span>&#10003;</span> Thank you! We'll be in touch shortly.
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Emergency note -->
+        <div class="emergency-note">
+          <span class="emergency-icon">&#9888;</span>
+          <div>
+            <strong>In an emergency always call SAPS first: 10111</strong><br>
+            WPSF volunteers are observers and reporters — for immediate criminal incidents, contact the police or your armed response provider directly.
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <img src="WPSFIcon.png" alt="WPSF Logo" class="footer-logo">
+      <div class="footer-text">
+        <p><strong>Wellway Protea Security Forum</strong></p>
+        <p>Wellway Park &amp; Proteaville &bull; Durbanville, Western Cape</p>
+        <p class="footer-tagline">"Making Our Community Safer!"</p>
+      </div>
+      <div class="footer-links">
+        <p>&#128222; <a href="tel:0613550832">061 355 0832</a></p>
+        <p>&#128140; <a href="mailto:dejan.dp.popovic@gmail.com">dejan.dp.popovic@gmail.com</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Wellway Protea Security Forum. Voluntary, non-profit neighbourhood watch.</p>
+    </div>
+  </footer>
+
+  <!-- ===== SCRIPTS ===== -->
+  <script>
+    function showTab(tabId, btn) {
+      // Hide all sections
+      document.querySelectorAll('.tab-section').forEach(function(sec) {
+        sec.classList.remove('active');
+      });
+      // Deactivate all buttons
+      document.querySelectorAll('.tab-btn').forEach(function(b) {
+        b.classList.remove('active');
+      });
+      // Show chosen section
+      document.getElementById(tabId).classList.add('active');
+      // Activate chosen button (btn may be a click event target or element)
+      if (btn && btn.classList) {
+        btn.classList.add('active');
+      }
+      // Scroll to top of content
+      document.querySelector('.tab-nav').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    // Wire up tab buttons properly on load
+    document.querySelectorAll('.tab-btn').forEach(function(btn, i) {
+      var tabs = ['welcome', 'about', 'contact'];
+      btn.setAttribute('data-tab', tabs[i]);
+      btn.onclick = function() { showTab(tabs[i], this); };
+    });
+
+    function handleForm(e) {
+      e.preventDefault();
+      document.querySelector('.contact-form').classList.add('hidden');
+      document.getElementById('form-success').classList.remove('hidden');
+    }
+  </script>
+
+</body>
+</html>
